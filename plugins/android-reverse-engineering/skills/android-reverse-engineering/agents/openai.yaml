@@ -1,0 +1,7 @@
+interface:
+  display_name: "Android Reverse Engineering"
+  short_description: "Decompile APK/XAPK/JAR/AAR files and extract HTTP API endpoints."
+  brand_color: "#10A37F"
+  default_prompt: "Use $android-reverse-engineering to decompile ./app.apk with --deobf and write api-report.md."
+policy:
+  allow_implicit_invocation: true

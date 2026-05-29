@@ -1,0 +1,41 @@
+{
+  "name": "android-reverse-engineering",
+  "version": "0.2.0-codex",
+  "description": "Codex plugin that bundles an Android reverse engineering skill for decompiling APK, XAPK, JAR, and AAR files and extracting HTTP API endpoints.",
+  "author": {
+    "name": "Simone Avogadro; Codex port prepared from the uploaded project"
+  },
+  "homepage": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill",
+  "repository": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill",
+  "license": "Apache-2.0",
+  "keywords": [
+    "android",
+    "reverse-engineering",
+    "apk",
+    "xapk",
+    "jadx",
+    "vineflower",
+    "fernflower",
+    "retrofit",
+    "okhttp",
+    "api-extraction"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Android Reverse Engineering",
+    "shortDescription": "Decompile Android packages and extract HTTP APIs.",
+    "longDescription": "Use this Codex skill to decompile Android APK/XAPK/JAR/AAR files with jadx or Vineflower/Fernflower, inspect manifest and architecture, extract Retrofit/OkHttp/Volley/hardcoded URL endpoints, and trace call flows from UI to network code.",
+    "developerName": "Simone Avogadro / Codex port",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "brandColor": "#10A37F",
+    "defaultPrompt": [
+      "Use $android-reverse-engineering to decompile ./app.apk with --deobf and write api-report.md.",
+      "Use $android-reverse-engineering to extract Retrofit, OkHttp, and hardcoded URL endpoints from the decompiled sources.",
+      "Use $android-reverse-engineering to trace the login flow from Activity/ViewModel to the HTTP request."
+    ]
+  }
+}
